@@ -1,0 +1,19 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+button {
+    margin: 5px;
+    padding: 7px;
+    background-color: green;
+    color: whitesmoke;
+    border-radius: 30px;
+    border: transparent;
+}
+
+button:hover {
+    background-color: rgb(4, 142, 4);
+    size: 1.1;
+}

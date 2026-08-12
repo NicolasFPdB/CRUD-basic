@@ -1,0 +1,26 @@
+-- BD Aula 8
+
+drop database if exists formcontrol;
+
+create database formcontrol;
+
+use formcontrol;
+
+create table Users (
+	id_user int primary key auto_increment,
+    nome varchar(200),
+	email VARCHAR(200),
+    senha VARCHAR(200),
+    cpf varchar(15)
+);
+
+insert into Users (nome, email, senha, cpf) values
+('Nicolas', 'Nicolas@gmail.com', '123456', 54043720874);
+
+insert into Users (nome, email, senha, cpf) values
+('Admin', 'ADMIN@gmail.com', '12345', 54043720874);
+
+insert into Users (nome, email, senha, cpf) values
+('Marcio' ,'USERS.MX@gmail.com', '12345', 54043720874);
+
+select * from Users;
